@@ -33,7 +33,7 @@ function PageHome() {
             </div>
             <div className="relative">
             <Image
-  src="/images/global-trade.png"
+  src="https://i.pinimg.com/736x/fc/ab/70/fcab7025e570f2179f7ebb2c9eddb720.jpg"
   alt="Global Trade"
   width={700}
   height={500}

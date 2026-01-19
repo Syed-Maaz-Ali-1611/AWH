@@ -4,6 +4,8 @@ const nextConfig = {
     typedRoutes: true,
   },
   images: {
+        domains: ["i.pinimg.com"],
+
     remotePatterns: [
       {
         protocol: "https",

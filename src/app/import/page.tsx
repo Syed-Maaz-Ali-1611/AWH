@@ -51,7 +51,7 @@ function ImportPage() {
             </div>
             <div className="relative">
               <Image
-  src="https://images.unsplash.com/photo-1587332066588-d1787e5e29c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+  src="https://i.pinimg.com/736x/47/41/97/474197ac409856a026f14af6f6282440.jpg"
   alt="Himalayan Pink Salt"
   width={1000}
   height={700}
