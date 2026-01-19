@@ -6,6 +6,8 @@ import Heading from "@/components/Heading/Heading";
 import SectionSliderProductCard from "@/components/SectionSliderProductCard";
 import { SPORT_PRODUCTS } from "@/data/data";
 import SectionClientSay from "@/components/SectionClientSay/SectionClientSay";
+import Image from "next/image";
+
 
 function ExportPage() {
   // Create pink salt ornament and product data
@@ -49,11 +51,15 @@ function ExportPage() {
               </div>
             </div>
             <div className="relative">
-              <img 
-                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-                alt="Pink Salt Ornaments" 
-                className="rounded-2xl shadow-2xl"
-              />
+           <Image
+  src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+  alt="Pink Salt Ornaments"
+  width={1000}
+  height={700}
+  priority
+  className="rounded-2xl shadow-2xl object-cover"
+/>
+
               <div className="absolute -bottom-6 -left-6 bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-xl">
                 <div className="text-3xl font-bold text-amber-600 dark:text-amber-400">50+</div>
                 <div className="text-gray-600 dark:text-gray-400">Countries Exported To</div>

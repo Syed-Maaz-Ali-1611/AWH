@@ -6,6 +6,7 @@ import Heading from "@/components/Heading/Heading";
 import SectionSliderProductCard from "@/components/SectionSliderProductCard";
 import { PRODUCTS } from "@/data/data";
 import SectionClientSay from "@/components/SectionClientSay/SectionClientSay";
+import Image from "next/image";
 
 function ImportPage() {
   // Filter or create pink salt related products for import
@@ -49,11 +50,16 @@ function ImportPage() {
               </div>
             </div>
             <div className="relative">
-              <img 
-                src="https://images.unsplash.com/photo-1587332066588-d1787e5e29c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
-                alt="Himalayan Pink Salt" 
-                className="rounded-2xl shadow-2xl"
-              />
+              <Image
+  src="https://images.unsplash.com/photo-1587332066588-d1787e5e29c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+  alt="Himalayan Pink Salt"
+  width={1000}
+  height={700}
+  priority
+  className="rounded-2xl shadow-2xl object-cover"
+/>
+
+
               <div className="absolute -bottom-6 -left-6 bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-xl">
                 <div className="text-3xl font-bold text-pink-600 dark:text-pink-400">84+</div>
                 <div className="text-gray-600 dark:text-gray-400">Minerals Contained</div>

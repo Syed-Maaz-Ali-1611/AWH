@@ -4,6 +4,7 @@ import ButtonPrimary from "@/shared/Button/ButtonPrimary";
 import ButtonSecondary from "@/shared/Button/ButtonSecondary";
 import SectionClientSay from "@/components/SectionClientSay/SectionClientSay";
 import Heading from "@/components/Heading/Heading";
+import Image from "next/image";
 
 function PageHome() {
   return (
@@ -31,11 +32,15 @@ function PageHome() {
               </div>
             </div>
             <div className="relative">
-              <img 
-                src="/images/global-trade.png" 
-                alt="Global Trade" 
-                className="rounded-2xl shadow-2xl"
-              />
+            <Image
+  src="/images/global-trade.png"
+  alt="Global Trade"
+  width={700}
+  height={500}
+  priority
+  className="rounded-2xl shadow-2xl object-cover"
+/>
+
               <div className="absolute -bottom-6 -left-6 bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-xl">
                 <div className="text-3xl font-bold text-primary-600 dark:text-primary-400">150+</div>
                 <div className="text-gray-600 dark:text-gray-400">Countries Covered</div>
